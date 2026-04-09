@@ -29,7 +29,7 @@ def train_and_save(train_df,test_df, model_name="rf"):
         y_pred = (y_probs > 0.5).astype(int)
 
         
-        print(f"Model: {model_name}")
+        print(f"Model: {model.__class__.__name__()}")
         print("ROC-AUC:", roc_auc_score(y_test, y_probs))
         print(classification_report(y_test, y_pred))
         
